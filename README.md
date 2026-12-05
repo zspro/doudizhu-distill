@@ -1,5 +1,9 @@
 # dictpen-doudizhu：端侧斗地主 AI
 
+> **声明**：本仓库所有代码和结论都由 deepseek-flash 和 glm-5.3-flash 完成，
+> 部分结论和代码未经人工审计，可能存在大量问题。
+
+
 把强老师模型（AlphaDou / PerfectDou / DouZero）的选牌策略，蒸馏成一个
 端侧运行的小打分网络（10.5 万参数，QuickJS 纯 CPU 前向，单步 ~2ms），
 导出成 JS 模块，内置在终端应用的斗地主游戏里。
