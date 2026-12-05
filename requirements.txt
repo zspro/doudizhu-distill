@@ -1,0 +1,8 @@
+# 训练与评估
+torch
+numpy
+# DouZero ONNX 推理（tools/gen_multi*.py 多老师标注）
+onnxruntime
+# 注意：PerfectDou / DouZero / AlphaDou 是外部仓库，不是 pip 依赖，
+# 位置用 DOUZERO_HOME / PERFECTDOU_HOME / ALPHADOU_HOME 环境变量指定（见 paths.py）。
+# JS 对拍需要 Node.js（harness/*.mjs）。

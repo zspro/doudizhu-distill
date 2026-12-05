@@ -1,0 +1,32 @@
+dictpen-doudizhu — 端侧斗地主策略蒸馏
+Copyright 2026 zspro
+
+This product includes software developed as part of the dictpen-doudizhu
+project, licensed under the Apache License, Version 2.0.
+
+======================================================================
+第三方组件与致谢（Third-party components and acknowledgements）
+======================================================================
+
+本仓库的训练/评测管线在运行时依赖以下外部开源项目（均不随仓库分发，
+通过环境变量指向本地检出，见 paths.py 与 README）：
+
+  * DouZero     https://github.com/kwai/DouZero                Apache-2.0
+                提供游戏环境实现与第三位老师。
+  * PerfectDou  https://github.com/Netease-Games-AI-Lab-Guangzhou/PerfectDou
+                                                              Apache-2.0
+                提供第二位老师；card_type.json 取自该仓库；
+                libCalculateLeftHands.so 为其闭源组件，仅本地使用。
+  * AlphaDou    https://github.com/rubbyzhang/AlphaDou             GPL-3.0
+                历史上作为第一位老师参与过数据生成。
+
+======================================================================
+模型权重许可分级（Model weights licensing）
+======================================================================
+
+本仓库随附的唯一模型权重 ckpt/stu_pd6k.pt 仅使用 PerfectDou
+（Apache-2.0）老师生成的数据训练，按 Apache-2.0 发布。
+
+训练数据里含 AlphaDou（GPL-3.0）生成部分的其余历史检查点未随本
+公开仓库分发，保留在私有主库。模型权重由他人模型输出训练所得，
+法律定性尚无定论，此处按谨慎原则分级。

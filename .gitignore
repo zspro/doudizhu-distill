@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+# 数据目录只保留 data/parts/（其余全部可再生）
+data/*
+!data/parts/
+*.npy
+# 导出对拍用例（dump_parity.py 生成）
+js/parity_cases.json
+.DS_Store
